@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Antigravity / Gemini
+.gemini/
+antigravity.config.json
+
+# Tool related
+*.log
+*.png
+*.jpg
+*.jpeg
+*.pdf
+!README.md
+!requirements.txt
+!app.py
+!utils/*.py
+!assets/
